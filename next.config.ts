@@ -8,11 +8,14 @@ const nextConfig: NextConfig = {
 	devIndicators: false,
 	reactCompiler: true,
 	cacheComponents: true,
-	experimental: {
-		typedEnv: true,
-		serverComponentsHmrCache: false,
-		optimizePackageImports: [
-			"lucide-react",
+experimental: {
+    useTypeScriptCli: true, // <-- ADD THIS EXACT LINE
+    typedEnv: true,
+    serverComponentsHmrCache: false,
+    optimizePackageImports: [
+      "lucide-react",
+// ... leave everything else below exactly the same ...
+
 			"@radix-ui/react-accordion",
 			"@radix-ui/react-alert-dialog",
 			"@radix-ui/react-avatar",
